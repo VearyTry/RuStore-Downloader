@@ -6,7 +6,7 @@
 
 [![Version](https://img.shields.io/badge/version-1.0.0-0077FF?style=flat-square)](https://raw.githubusercontent.com/VearyTry/RuStore-Downloader/refs/heads/main/userscript.user.js)
 [![License: MIT](https://img.shields.io/badge/license-MIT-10b981?style=flat-square)](#лицензия)
-[![Userscript](https://img.shields.io/badge/Tampermonkey%20%7C%20Violentmonkey-ready-222222?style=flat-square)](#установка)
+[![Userscript](https://img.shields.io/badge/Tampermonkey%20%7C%20Violentmonkey-222222?style=flat-square)](#установка)
 [![Telegram](https://img.shields.io/badge/Telegram-@VearyCode-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/VearyCode)
 
 <br>
