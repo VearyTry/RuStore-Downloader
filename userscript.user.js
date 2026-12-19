@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RuStore APK Downloader
 // @namespace    https://t.me/VearyCode
-// @version      1.0
+// @version      1.0.0
 // @description  Кнопка для RuStore
 // @author       VearyTry
 // @match        https://www.rustore.ru/catalog/app/*
